@@ -1,0 +1,71 @@
+baseURL = 'https://tmullayanov.github.io/'
+locale = 'ru'
+title = 'Mind Debug'
+theme = 'papermod'
+
+defaultContentLanguage = "ru"
+defaultContentLanguageInSubdir = false
+
+mainSections = ["notes", "essays"]
+
+[languages.ru]
+label = "Русский"
+locale = "ru-RU"
+weight = 1
+title = "Mind Debug"
+
+[languages.en]
+label = "English"
+locale = "en-US"
+weight = 2
+title = "Mind Debug"
+
+[[languages.ru.menus.main]]
+name = "Эссе"
+pageRef = "/essays"
+weight = 10
+
+[[languages.en.menus.main]]
+name = "Essays"
+pageRef = "/essays"
+weight = 10
+
+[[languages.ru.menus.main]]
+name = "Заметки"
+pageRef = "/notes"
+weight = 15
+
+[[languages.en.menus.main]]
+name = "Notes"
+pageRef = "/notes"
+weight = 15
+
+[[languages.ru.menus.main]]
+name = "Теги"
+pageRef = "/tags"
+weight = 20
+
+[[languages.en.menus.main]]
+name = "Tags"
+pageRef = "/tags"
+weight = 20
+
+[[languages.ru.menus.main]]
+name = "Об авторе"
+pageRef = "/about"
+weight = 30
+
+[[languages.en.menus.main]]
+name = "About"
+pageRef = "/about"
+weight = 30
+
+
+[params]
+hideFooter = true
+defaultTheme = "auto"
+ShowReadingTime = true
+ShowCodeCopyButtons = true
+ShowPostNavLinks = false
+showtoc = true
+tocopen = false
