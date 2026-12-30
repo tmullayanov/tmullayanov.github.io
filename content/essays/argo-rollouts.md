@@ -1,6 +1,7 @@
 +++
 title="Argo Rollouts"
 date=2026-05-25
+summary="Обновляем продакшен без страха."
 
 [params]
 tags = ["software", "system-design", "architecture", "k8s", "devops"]
@@ -8,8 +9,6 @@ categories = ["System Design"]
 
 +++
 
-
-#canary #software-engineering #devops
 # Канареечные релизы: ручная маршрутизация, Istio и Argo Rollouts
 
 Канареечные релизы - хороший способ сделать релизы чуточку безопаснее, а работу с продакшеном - спокойнее и увереннее.

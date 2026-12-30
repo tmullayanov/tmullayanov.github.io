@@ -6,7 +6,7 @@ theme = 'papermod'
 defaultContentLanguage = "ru"
 defaultContentLanguageInSubdir = false
 
-mainSections = ["notes", "essays"]
+mainSections = ["essays", "notes"]
 
 [languages.ru]
 label = "Русский"
