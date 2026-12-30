@@ -69,3 +69,4 @@ ShowCodeCopyButtons = true
 ShowPostNavLinks = false
 showtoc = true
 tocopen = false
+disableSpecial1stPost = true
