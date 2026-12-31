@@ -3,7 +3,7 @@
     &copy; {{ now.Year }} {{ site.Title }}
   </span>
   ·
-  <a href="{{ "about/" | relLangURL }}">About</a>
+  <a href="{{ "about/" | relLangURL }}">{{ i18n "footer_about" | default "About" }}</a>
   ·
   <a href="{{ "index.xml" | relLangURL }}">RSS</a>
 </footer>
